@@ -146,9 +146,13 @@
     <section class="section section-form" id="apply">
       <div class="wrap form-layout reveal">
         <div>
-          <h2>Apply now</h2>
+          <h2>Apply to Eagles Marketing</h2>
           <p class="lead-dark">Tell us a bit about yourself. Your application goes straight to our recruitment team.</p>
-          <p>Prefer to talk? Call <a href="tel:+447928103894">07928 103894</a> or email <a href="mailto:recruitment@eaglesmarketing.org">recruitment@eaglesmarketing.org</a>.</p>
+          <p>Have a question before you apply?</p>
+          <div class="actions">
+            <a class="button button-outline-dark" href="tel:+447928103894">Call recruitment</a>
+            <a class="button button-outline-dark" href="https://wa.me/447928103894">WhatsApp</a>
+          </div>
         </div>
         <div class="form-card">
           <form class="form" name="application" method="POST" action="https://formsubmit.co/recruitment@eaglesmarketing.org" enctype="multipart/form-data" data-form="application">
@@ -172,8 +176,10 @@
               </div>
             </div>
             <div class="field">
-              <label for="app-location">Location <span class="req">(required)</span></label>
-              <input id="app-location" name="location" type="text" autocomplete="address-level2" placeholder="Town or city" required>
+              <label class="choice">
+                <input type="checkbox" name="age_18_or_over" value="Yes" required>
+                <span>I confirm I am 18 or older. <span class="req">(required)</span></span>
+              </label>
             </div>
             <fieldset class="field">
               <legend>Do you have the right to work in the UK? <span class="req">(required)</span></legend>
