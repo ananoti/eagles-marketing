@@ -183,6 +183,7 @@ picture.hero-logo img { width: 100%; height: auto; border-radius: 1.25rem; box-s
 .person { margin: 0; }
 .person img, .person picture img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 22%; border-radius: var(--radius); box-shadow: var(--shadow); }
 .person figcaption { margin-top: 1rem; }
+article.person > picture + strong { margin-top: 1rem; }
 .person strong { display: block; font-size: 1.35rem; letter-spacing: -.02em; }
 .person .role { display: block; margin-top: .15rem; color: var(--accent-dark); font-weight: 700; }
 
