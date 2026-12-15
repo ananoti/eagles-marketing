@@ -252,7 +252,7 @@ details p { margin: 0 0 1rem; }
 .cta-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
 .cta-band h2 { margin-bottom: .4rem; font-size: clamp(1.75rem, 4vw, 2.5rem); }
 .cta-band p { margin: 0; }
-.cta-band .button { background: var(--white); border-color: var(--white); }
+.cta-band .button { background: var(--white); border-color: var(--white); color: var(--black); }
 .cta-band .button:hover { background: var(--black); border-color: var(--black); color: var(--white); }
 .cta-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 
