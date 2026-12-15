@@ -172,8 +172,13 @@ picture.hero-logo img { width: 100%; height: auto; border-radius: 1.25rem; box-s
 
 .strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
 .strip img, .strip picture img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
+.event-strip img, .event-strip picture img { aspect-ratio: 3 / 2; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12.5rem), 1fr)); gap: .85rem; margin-top: 1.25rem; }
 .gallery img, .gallery picture img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: .7rem; }
+.awards-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.awards-gallery a { display: block; border-radius: var(--radius); }
+.awards-gallery img { display: block; width: 100%; height: auto; border-radius: inherit; }
+.awards-gallery a:hover { box-shadow: 0 0 0 2px var(--accent-dark); }
 .feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
 .feature { margin: 0; overflow: hidden; border: 1px solid var(--light-line); border-radius: var(--radius); background: rgba(255, 255, 255, .04); }
 .feature img, .feature picture img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
@@ -333,6 +338,7 @@ label.choice:has(input[type="checkbox"]) { display: flex; align-items: flex-star
   .card-grid, .stages, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .trip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .awards-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .video-grid { grid-template-columns: minmax(0, 1fr); }
 }
@@ -343,6 +349,7 @@ label.choice:has(input[type="checkbox"]) { display: flex; align-items: flex-star
   .field-row { gap: 0; }
   .actions .button, .cta-actions .button { width: 100%; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .awards-gallery { grid-template-columns: minmax(0, 1fr); }
   .hero-logo { width: min(80%, 18rem); }
 }
 @media (max-width: 22rem) { .logo-text { display: none; } }
