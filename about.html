@@ -30,6 +30,16 @@
     #team .person picture { display:block; }
     #team .team-grid { gap: 2.25rem 1.75rem; }
     #team .team-grid + h3 { padding-top:2rem; border-top:1px solid #22150925; max-width:46rem; }
+    #stage-4 { max-width:46rem; margin-top:2.5rem; padding-top:2rem; border-top:1px solid #22150925; scroll-margin-top:7rem; }
+    #stage-4 .kicker { line-height:1.5; }
+    .stage-four-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem; margin-top:1.6rem; }
+    #stage-4 strong { font-size:1.2rem; line-height:1.3; }
+    #stage-4 .role { font-size:1rem; }
+    @media(max-width:42rem) {
+      .stage-four-grid { grid-template-columns:1fr; }
+      #stage-4 figure { display:grid; align-items:center; grid-template-columns:32% 1fr; gap:1rem; }
+      #stage-4 figcaption { margin:0; }
+    }
   </style>
 </head><body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -139,6 +149,33 @@
             <p>Favour is an Assistant Managing Director and the founder of The Nobles Enterprise, focused on building leaders, not just sales. His goal is Stage 6 by May 2027, with his own office and a team that wins the right way, where people grow faster than they thought they could and success is measured by how many leaders are created.</p>
           </article>
         </div>
+        <section id="stage-4" aria-labelledby="stage-4-title">
+          <p class="kicker kicker-dark">Business Development Programme</p>
+          <h3 class="sub" id="stage-4-title">Meet our Stage 4 team</h3>
+          <div class="stage-four-grid">
+            <figure class="person">
+              <img src="assets/network/aaron.svg" width="480" height="480" alt="Portrait of Aaron Edwards" loading="lazy" decoding="async">
+              <figcaption>
+                <strong>Aaron Edwards</strong>
+                <span class="role">AEGlobal</span>
+              </figcaption>
+            </figure>
+            <figure class="person">
+              <img src="assets/network/morne.svg" width="480" height="480" alt="Portrait of Morne Nemdil" loading="lazy" decoding="async">
+              <figcaption>
+                <strong>Morne Nemdil</strong>
+                <span class="role">Zephyr Marketing</span>
+              </figcaption>
+            </figure>
+            <figure class="person">
+              <img src="assets/network/moussa.svg" width="480" height="480" alt="Portrait of Moussa Dera" loading="lazy" decoding="async">
+              <figcaption>
+                <strong>Moussa Dera</strong>
+                <span class="role">Mansa Organisation</span>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
       </div>
     </section>
 
